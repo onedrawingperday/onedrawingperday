@@ -2,7 +2,11 @@
 title = "Projects"
 date = "21 Nov 21 7:44 EEST"
 +++
-Hey! I'm Alexandros. I make websites (see below 👇) and design for print (like this <a href="/Assemblies-Naked-Punch.pdf" class="intext" target="_blank" rel="noopener noreferrer">supplement</a> and this <a href="https://www.embitsakis.com/?=$3#view=persistent,0" class="intext" target="_blank" rel="noopener noreferrer">book</a>). Check out my drawings on <a href="https://instagram.com/onedrawingperday" class="intext" target="_blank" rel="noopener noreferrer">IG</a>. To say “<span style="color:red">hi!</span>” just click on the bouncing smiley. Cheers!
+Hey! I'm Alexandros. I design and develop responsive websites for visual artists, contemporary art collections and cultural organisations. My practice brings together content organisation, typography, user experience design and implementation, alongside editorial and print design.
+
+**Selected projects below👇**
+
+For print, see this <a href="/Assemblies-Naked-Punch.pdf" class="intext" target="_blank" rel="noopener noreferrer">supplement</a> and this <a href="https://www.embitsakis.com/?=$3#view=persistent,0" class="intext" target="_blank" rel="noopener noreferrer">book</a>). Check out my drawings on <a href="https://instagram.com/onedrawingperday" class="intext" target="_blank" rel="noopener noreferrer">IG</a>. To say “<span style="color:red">hi!</span>” just click on the bouncing smiley. Cheers!
 
 [https://www.potentialproject.gr](https://www.potentialproject.gr)
 [https://www.embitsakis.com](https://www.embitsakis.com)
@@ -10,7 +14,6 @@ Hey! I'm Alexandros. I make websites (see below 👇) and design for print (like
 [https://www.galleryalma.com](https://www.galleryalma.com)
 [https://www.svetlin.gr](https://www.svetlin.gr)
 [https://www.mantalinapsoma.com](https://www.mantalinapsoma.com)
-[https://www.oneangelabroad.com](https://www.oneangelabroad.com)
 [https://www.dimitrisgeorgakopoulos.gr](https://www.dimitrisgeorgakopoulos.gr)
 [https://assembliessummit.tumblr.com](https://assembliessummit.tumblr.com)
 [https://unknownartistproject.tumblr.com](https://unknownartistproject.tumblr.com/)
