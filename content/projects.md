@@ -2,7 +2,7 @@
 title = "Projects"
 date = "21 Nov 21 7:44 EEST"
 +++
-Hey! I'm Alexandros. I design and develop responsive websites for visual artists, contemporary art collections and cultural organisations. My practice brings together content organisation, typography, user experience design and implementation, alongside editorial and print design.
+Hey! I’m Alexandros. I design and develop responsive websites for visual artists, contemporary art collections and cultural organisations. My practice brings together content organisation, typography, user experience and hands-on implementation, alongside print.
 
 **Selected projects below👇**
 
